@@ -1,0 +1,8 @@
+Hi,
+This is Jyotirmay Mishra
+Learing File Operation in Java
+Java is wonderful
+You know we can use streams in a fun way
+Java Streams could even let you count
+how many times word Java used here in this file
+Cool!!!
